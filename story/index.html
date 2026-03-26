@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>心跳學園：轉角遇到愛</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- 首頁 -->
+        <div id="home-screen" class="screen active fade-effect">
+            <h1 class="game-title">心跳學園<br>轉角遇到愛</h1>
+            <p class="game-intro">新學期的第一天，總是充滿著未知的邂逅。</p>
+            <p class="game-intro">這是一個關於校園與青春的互動文字故事。你的每一個選擇，都將引導你體會不同的校園生活與羈絆。<br><br>請跟隨你的直覺，展開這段屬於你的青春物語吧！</p>
+            <button id="start-btn" class="btn primary-btn">開始故事</button>
+        </div>
+
+        <!-- 故事畫面 -->
+        <div id="story-screen" class="screen">
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+            <div class="story-card">
+                <h2 id="story-title" class="story-title"></h2>
+                <div id="story-text" class="story-text"></div>
+            </div>
+            <div id="choices-container" class="choices-container">
+                <!-- 選項按鈕會透過 JavaScript 動態生成 -->
+            </div>
+        </div>
+
+        <!-- 結局畫面 -->
+        <div id="ending-screen" class="screen">
+            <div class="ending-card fade-effect">
+                <h2 id="ending-title" class="ending-title"></h2>
+                <div id="ending-text" class="story-text text-center"></div>
+                <button id="restart-btn" class="btn primary-btn mt-4">重新開始故事</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
